@@ -1,13 +1,13 @@
 name = "BadOptimizations"
-filename = "BadOptimizations-2.4.1-26.2-fabric.jar"
+filename = "BadOptimizations-2.4.1-26.3-fabric.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/g96Z4WVZ/versions/JmPs4Wie/BadOptimizations-2.4.1-26.2-fabric.jar"
+url = "https://cdn.modrinth.com/data/g96Z4WVZ/versions/Sp0ctspw/BadOptimizations-2.4.1-26.3-fabric.jar"
 hash-format = "sha1"
-hash = "b36b001f869d04245523807d9ccb26a085f243b4"
+hash = "4cc25ce6217326ff14169f5358921773297e9475"
 
 [update]
 [update.modrinth]
 mod-id = "g96Z4WVZ"
-version = "JmPs4Wie"
+version = "Sp0ctspw"

@@ -1,0 +1,13 @@
+name = "libIPN"
+filename = "libIPN-fabric-26.2-6.8.3.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/onSQdWhM/versions/SkvWSBFK/libIPN-fabric-26.2-6.8.3.jar"
+hash-format = "sha1"
+hash = "356e9327929c8559f48cd151bbe7ece38d83d82a"
+
+[update]
+[update.modrinth]
+mod-id = "onSQdWhM"
+version = "SkvWSBFK"

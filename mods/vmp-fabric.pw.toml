@@ -1,13 +1,13 @@
 name = "Very Many Players (Fabric)"
-filename = "vmp-fabric-mc26.2-rc-2-0.2.0+beta.7.235-all.jar"
+filename = "vmp-fabric-mc26.3-0.2.0+beta.7.238-all.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/wnEe9KBa/versions/ctUJb2pi/vmp-fabric-mc26.2-rc-2-0.2.0%2Bbeta.7.235-all.jar"
+url = "https://cdn.modrinth.com/data/wnEe9KBa/versions/2TFDVjDf/vmp-fabric-mc26.3-0.2.0%2Bbeta.7.238-all.jar"
 hash-format = "sha1"
-hash = "9a4cd2bb701eb61c7940b782e7080792fdc47919"
+hash = "ef7581bcd175eda07e2ebff0ddfd3094aa36026b"
 
 [update]
 [update.modrinth]
 mod-id = "wnEe9KBa"
-version = "ctUJb2pi"
+version = "2TFDVjDf"
