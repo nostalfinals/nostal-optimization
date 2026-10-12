@@ -1,0 +1,13 @@
+name = "Language Reload"
+filename = "language-reload-1.7.8+26.3.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/uLbm7CG6/versions/QVn4cccd/language-reload-1.7.8%2B26.3.jar"
+hash-format = "sha1"
+hash = "e6fd2df83d1d3d0f352a7e45eaf76f4551c136f2"
+
+[update]
+[update.modrinth]
+mod-id = "uLbm7CG6"
+version = "QVn4cccd"

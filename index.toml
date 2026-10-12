@@ -225,8 +225,9 @@ hash = "b1b2b2d8bf0a1ec2b943227e3ad8739a4d376dccc9d9085bc86a1cbf16f17856"
 metafile = true
 
 [[files]]
-file = "mods/inventory-profiles-next.pw.toml.disabled"
-hash = "8c4f9a3564db0d7880c8cdb6011d6ee8d972b4a28d18508d8bda50fe52c70fa0"
+file = "mods/inventory-profiles-next.pw.toml"
+hash = "e538ae682e425f0bc4c666796ead0ffea44be7e5a89900192319f202b83606b6"
+metafile = true
 
 [[files]]
 file = "mods/iris.pw.toml"
@@ -234,12 +235,14 @@ hash = "c2e4b5476d48cac4a529896ced3ab70e9646749590c3b4c3de25bafcd2bf254b"
 metafile = true
 
 [[files]]
-file = "mods/language-reload.pw.toml.disabled"
-hash = "ab29335cc18f8478ebbb2761c3c6f371494f806f0a174be9787e324c4765d0f7"
+file = "mods/language-reload.pw.toml"
+hash = "71148f0f4e6c1061b32bc318e5f2d63c3a79eedc3c791ed55727204bab8c68df"
+metafile = true
 
 [[files]]
-file = "mods/libipn.pw.toml.disabled"
-hash = "7f91314494219b63b68ea8cbe89167a6ae36d316c404bf269e344548bc3ce824"
+file = "mods/libipn.pw.toml"
+hash = "0595cbbaa7d105aee5ff6bd72a2840a2a587b343b502cad0f3c3e1a180bd723f"
+metafile = true
 
 [[files]]
 file = "mods/lithium.pw.toml"
@@ -327,8 +330,9 @@ hash = "706e37dbf146faf56e1635a7f91bcd797951e209cfe1ded12709b242adb79ceb"
 metafile = true
 
 [[files]]
-file = "mods/zoomify.pw.toml.disabled"
-hash = "6a298e7be2078fa738f07a103686034bade26eb208949dc98e52aa4df5ceafb3"
+file = "mods/zoomify.pw.toml"
+hash = "f38c7053e868ddb47551a08d115ee50a17460ff3ca3fc889967b4d921f6aae8f"
+metafile = true
 
 [[files]]
 file = "options.txt"
