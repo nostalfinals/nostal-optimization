@@ -1,13 +1,13 @@
 name = "WorldEdit"
-filename = "worldedit-mod-7.4.6-beta-01.jar"
+filename = "worldedit-mod-7.4.7-beta-01.jar"
 side = "server"
 
 [download]
-url = "https://cdn.modrinth.com/data/1u6JkXh5/versions/J63KECL1/worldedit-mod-7.4.6-beta-01.jar"
+url = "https://cdn.modrinth.com/data/1u6JkXh5/versions/Fgorsc3u/worldedit-mod-7.4.7-beta-01.jar"
 hash-format = "sha1"
-hash = "a472b8e464f45aeb6231a0474e7746978225caa8"
+hash = "c1f6336f0b43996c07e76fe68cf9b34fe1adc474"
 
 [update]
 [update.modrinth]
 mod-id = "1u6JkXh5"
-version = "J63KECL1"
+version = "Fgorsc3u"

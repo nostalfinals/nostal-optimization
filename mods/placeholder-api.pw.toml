@@ -1,13 +1,13 @@
 name = "Text Placeholder API"
-filename = "placeholder-api-3.2.0+26.3.jar"
+filename = "placeholder-api-3.3.0+26.4.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/eXts2L7r/versions/lXytLqWj/placeholder-api-3.2.0%2B26.3.jar"
+url = "https://cdn.modrinth.com/data/eXts2L7r/versions/JQNA7QrS/placeholder-api-3.3.0%2B26.4.jar"
 hash-format = "sha1"
-hash = "4c455faa6333dbaef72cedbb91fe4a2a03176741"
+hash = "3abf549cfd0886e80ba4956faa4e04fa1ff09b28"
 
 [update]
 [update.modrinth]
 mod-id = "eXts2L7r"
-version = "lXytLqWj"
+version = "JQNA7QrS"

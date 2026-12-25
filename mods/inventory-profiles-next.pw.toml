@@ -1,13 +1,13 @@
 name = "Inventory Profiles Next"
-filename = "InventoryProfilesNext-fabric-26.3-2.3.8.jar"
+filename = "InventoryProfilesNext-fabric-26.4-2.3.9.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/O7RBXm3n/versions/y8vT21Sb/InventoryProfilesNext-fabric-26.3-2.3.8.jar"
+url = "https://cdn.modrinth.com/data/O7RBXm3n/versions/Nyufk2lE/InventoryProfilesNext-fabric-26.4-2.3.9.jar"
 hash-format = "sha1"
-hash = "2e0c90e7a1e7aab6cd6d65349f55b69f79995a9e"
+hash = "042195f1707392af3326aec6d755257b50e7282f"
 
 [update]
 [update.modrinth]
 mod-id = "O7RBXm3n"
-version = "y8vT21Sb"
+version = "Nyufk2lE"

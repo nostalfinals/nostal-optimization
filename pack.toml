@@ -1,16 +1,16 @@
 name = "nostal-optimization"
 author = "Nostal Yuu"
-version = "1.9.0"
+version = "1.10.0"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "2bd08e61e4ab61d4e105c288b55fbeabcbef31f3e25c64af6231419a55f0ce67"
+hash = "835f2816213404891621be50408f7644597170b7e46f2de5c81830cc65e3fa2c"
 
 [versions]
-fabric = "0.19.5"
-minecraft = "26.3"
+fabric = "0.20.1"
+minecraft = "26.4.1"
 
 [options]
-acceptable-game-versions = ["26.3"]
+acceptable-game-versions = ["26.4.1", "26.4"]

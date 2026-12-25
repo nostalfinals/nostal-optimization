@@ -1,13 +1,13 @@
 name = "ViaFabricPlus"
-filename = "ViaFabricPlus-5.1.0.jar"
+filename = "ViaFabricPlus-5.2.2.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/rIC2XJV4/versions/8ZYrgBNA/ViaFabricPlus-5.1.0.jar"
+url = "https://cdn.modrinth.com/data/rIC2XJV4/versions/LtfhykQz/ViaFabricPlus-5.2.2.jar"
 hash-format = "sha1"
-hash = "36053450f24ddf78874ec325eee38e4f1c43eee6"
+hash = "d6ce113390b9bed035cbd838c18e610a62da7f7a"
 
 [update]
 [update.modrinth]
 mod-id = "rIC2XJV4"
-version = "8ZYrgBNA"
+version = "LtfhykQz"

@@ -1,13 +1,13 @@
 name = "Fabric Language Kotlin"
-filename = "fabric-language-kotlin-1.14.1+kotlin.2.4.20.jar"
+filename = "fabric-language-kotlin-1.14.4+kotlin.2.5.0.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/Ha28R6CL/versions/eRRZzGMc/fabric-language-kotlin-1.14.1%2Bkotlin.2.4.20.jar"
+url = "https://cdn.modrinth.com/data/Ha28R6CL/versions/5gm6MHc3/fabric-language-kotlin-1.14.4%2Bkotlin.2.5.0.jar"
 hash-format = "sha1"
-hash = "62ae40a31b689b52fde399f2143d547a631e942c"
+hash = "0f6486d270a42d8004139b593fee2367756a3b2b"
 
 [update]
 [update.modrinth]
 mod-id = "Ha28R6CL"
-version = "eRRZzGMc"
+version = "5gm6MHc3"

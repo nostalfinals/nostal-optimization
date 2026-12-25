@@ -1,13 +1,13 @@
 name = "Shulker Box Tooltip"
-filename = "shulkerboxtooltip-fabric-5.4.2+26.3.jar"
+filename = "shulkerboxtooltip-fabric-5.4.4+26.4.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/2M01OLQq/versions/Cj9VEeGt/shulkerboxtooltip-fabric-5.4.2%2B26.3.jar"
+url = "https://cdn.modrinth.com/data/2M01OLQq/versions/KdyofmCJ/shulkerboxtooltip-fabric-5.4.4%2B26.4.jar"
 hash-format = "sha1"
-hash = "2280c8ca8d77b4dcd5617daab3428b8115bef8d6"
+hash = "8222b4d1284fc0c381040991a6715fb70b8d6f34"
 
 [update]
 [update.modrinth]
 mod-id = "2M01OLQq"
-version = "Cj9VEeGt"
+version = "KdyofmCJ"

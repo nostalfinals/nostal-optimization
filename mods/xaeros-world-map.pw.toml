@@ -1,13 +1,13 @@
 name = "Xaero's World Map"
-filename = "xaeroworldmap-fabric-26.3-1.46.4.jar"
+filename = "xaeroworldmap-fabric-26.4-1.47.5.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/NcUtCpym/versions/UleMm8za/xaeroworldmap-fabric-26.3-1.46.4.jar"
+url = "https://cdn.modrinth.com/data/NcUtCpym/versions/b2k8JmOb/xaeroworldmap-fabric-26.4-1.47.5.jar"
 hash-format = "sha1"
-hash = "11bd97b82a33585cab32678dc92a1ea7e3da5954"
+hash = "dbfbf9ca28a9781edc015453199c0b75d066ba29"
 
 [update]
 [update.modrinth]
 mod-id = "NcUtCpym"
-version = "UleMm8za"
+version = "b2k8JmOb"
